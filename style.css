@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f6f4;
+  color: #1f1f1f;
+}
+.demo-banner {
+  padding: 6px 12px;
+  background: #fbebdd;
+  color: #7a3e0f;
+  font-size: 12px;
+  text-align: center;
+}
+.screen {
+  padding: 16px 20px 88px; /* 下はメニューに隠れないように空ける */
+}
+.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: 64px;
+  border-top: 1px solid #dadad6;
+  background: #ffffff;
+}
+.tabbar button {
+  border: 0;
+  background: none;
+  color: #5c5c5c;
+  font-size: 12px;
+}
+.tabbar button[aria-current="page"] {
+  color: #2f5d8c;
+  font-weight: bold;
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STRAND（デモ版）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-banner">デモ版：実在の個人情報は入力しないでください</div>
+
+  <main>
+    <section id="screen-customers" class="screen">
+      <h1>お客様</h1>
+      <p>（ここにお客様の一覧が入ります）</p>
+    </section>
+    <section id="screen-calendar" class="screen" hidden>
+      <h1>カレンダー</h1>
+      <p>準備中です</p>
+    </section>
+    <section id="screen-settings" class="screen" hidden>
+      <h1>設定</h1>
+      <p>準備中です</p>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button type="button" data-screen="calendar">カレンダー</button>
+    <button type="button" data-screen="customers">お客様</button>
+    <button type="button" data-screen="settings">設定</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
